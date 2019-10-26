@@ -1,1 +1,1 @@
-Welcome to the awaisite wiki!
+Suis les pages dans l'ordre stp -------------------------------------------------------->
