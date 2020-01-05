@@ -10,8 +10,8 @@ Déjà regardez [ce tuto](https://www.youtube.com/watch?v=gm2RCfjXS3s) qui expli
 **2.** Vous dézipper l'archive, et dans le dossier de votre page html vous créez si c'est pas déjà fait un dossier css dans lequel vous mettez bootstrap.min.css (vous pouvez faire un dossier js aussi ça pourra servir).
 Vous créez au passage une page css "style.css" ou autrement comme vous voulez mais faut assumer après:
 
-![](https://i.imgur.com/le2A0n0.png)
-![](https://i.imgur.com/fBiDWHN.png)
+![](https://i.imgur.com/jLH6GP5.png)
+![](https://i.imgur.com/UzYGwdY.png)
 
 **3.** Vous éditez votre page html et vous essayez d'avoir une trame de la sorte (désolé j'ai pas trouvé comment vous mettre le code direct donc faudra recopier):
 
