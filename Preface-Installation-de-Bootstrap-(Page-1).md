@@ -16,25 +16,27 @@ Vous créez au passage une page css "style.css" ou autrement comme vous voulez m
 **3.** Vous éditez votre page html et vous essayez d'avoir une trame de la sorte (désolé j'ai pas trouvé comment vous mettre le code direct donc faudra recopier):
 
 ![](https://i.imgur.com/a0eRoLr.png)
-`<!doctype html>`
-`<html lang="en">`
-  `<head>`
-    `<!-- meta tags -->`
-    `<meta charset="utf-8">`
+'''
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- meta tags -->
+    <meta charset="utf-8">
 
-    `<!-- Bootstrap/CSS -->`
-    `<link rel="stylesheet" href="css/bootstrap.min.css">`
-    `<link rel="stylesheet" href="css/style.css">`
+    <!-- Bootstrap/CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 
-    `<title>page tuto</title>`
-  `</head>`
-  `<body>`
-    `<h1>oui</h1>`
+    <title>page tuto</title>
+  </head>
+  <body>
+    <h1>oui</h1>
 
-    `<button class="btn btn-primary">Large button</button>`
+    <button class="btn btn-primary">Large button</button>
 
-  `</body>`
+  </body>
 
-    `<!-- script JS -->`
-`</html>`
+    <!-- script JS -->
+</html>
+'''
 **4.** Voila vous pouvez utiliser Bootstrap c'est bien. Maintenant faut savoir l'utiliser donc go [deuxième page](https://github.com/AntoineVADES/wiki-bootstrap-css/wiki/Utilisation-de-Bootstrap)
