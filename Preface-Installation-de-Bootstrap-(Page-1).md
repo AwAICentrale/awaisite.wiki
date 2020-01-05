@@ -13,10 +13,8 @@ Vous créez au passage une page css "style.css" ou autrement comme vous voulez m
 ![](https://i.imgur.com/jLH6GP5.png)
 ![](https://i.imgur.com/UzYGwdY.png)
 
-**3.** Vous éditez votre page html et vous essayez d'avoir une trame de la sorte (désolé j'ai pas trouvé comment vous mettre le code direct donc faudra recopier):
-
-![](https://i.imgur.com/a0eRoLr.png)
-```
+**3.** Vous éditez votre page html et vous essayez d'avoir une trame de la sorte:
+```html
 <!doctype html>
 <html lang="en">
   <head>
@@ -31,8 +29,6 @@ Vous créez au passage une page css "style.css" ou autrement comme vous voulez m
   </head>
   <body>
     <h1>oui</h1>
-
-    <button class="btn btn-primary">Large button</button>
 
   </body>
 
