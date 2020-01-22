@@ -21,7 +21,9 @@ au bouton de s'étendre sur toute la largeur de son "container" d'origine. -->
 <!-- A insérer avant la balise de fin de navbar (</nav>), permet d'insérer
  un bouton login sur la droite de la navbar. La classe btn-danger me semble plus appropriée ici -->
 ```
-```
+
+```html
+
 ```
 ```
 ```
