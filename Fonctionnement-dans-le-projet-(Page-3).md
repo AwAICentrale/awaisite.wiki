@@ -15,7 +15,7 @@ au bouton de s'étendre sur toute la largeur de son "container" d'origine. -->
 ```html
 <div class="pull-right">
         <ul class="nav navbar-nav">
-            <li><button type="submit" class="btn navbar-btn btn-danger"Login</button></li>
+            <li><button type="submit" class="btn navbar-btn btn-danger">Login</button></li>
         </ul>     
 </div>
 <!-- A insérer avant la balise de fin de navbar (</nav>), permet d'insérer
